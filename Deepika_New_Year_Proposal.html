@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#210817">
+<title>Deepika — My Forever Love ❤️</title>
+<style>
+*{box-sizing:border-box} 
+body{margin:0;min-height:100vh;padding:22px;display:grid;place-items:center;overflow-x:hidden;
+font-family:Georgia,'Times New Roman',serif;color:#fff5f8;
+background:radial-gradient(ellipse at 20% 10%,#8b2450 0,transparent 38%),
+radial-gradient(ellipse at 90% 85%,#59204c 0,transparent 40%),linear-gradient(145deg,#160711,#2a0b20 60%,#100611)}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.float{position:absolute;bottom:-45px;color:#ff9fbd;opacity:.75;animation:rise linear infinite;text-shadow:0 0 15px #ff4e8b}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.card{position:relative;width:min(100%,650px);padding:clamp(27px,6vw,55px) clamp(20px,5vw,45px);
+text-align:center;border:1px solid #ffc3d544;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff08);
+box-shadow:0 25px 90px #0009,0 0 35px #ff5c9a18;backdrop-filter:blur(14px)}
+.eyebrow{font:600 10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#ffc0d5}
+h1{font-size:clamp(48px,12vw,78px);line-height:1;margin:19px 0 8px;color:#ffe0eb;text-shadow:0 0 25px #ff77a7}
+h1 span{font-size:.55em}.year{font:500 16px Arial,sans-serif;letter-spacing:3px;color:#ffd0df}
+.rose{font-size:30px;margin:19px 0;color:#ff9fbd}
+p{font-size:clamp(16px,3.8vw,19px);line-height:1.8;color:#ffedf3;margin:17px 0}
+.highlight{color:#ffc0d5;font-style:italic}
+.question{font-size:clamp(22px,5.3vw,31px);line-height:1.5;color:#fff;margin:27px 0 12px}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+button{border:0;border-radius:999px;padding:15px 23px;font-size:15px;font-weight:bold;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-3px) scale(1.02)}
+.yes{color:white;background:linear-gradient(120deg,#ff8ab1,#e52d70);box-shadow:0 8px 25px #e52d7055}
+.time{color:#ffe3ed;background:#ffffff12;border:1px solid #ffc3d577}
+#reply{min-height:48px;margin:22px 0 0;color:#ffd1e0;font-size:19px;line-height:1.6}
+.signature{margin-top:28px;color:#eab9ca;font:11px Arial,sans-serif;letter-spacing:2px}
+.small{font-size:13px;color:#d8aabd;margin-top:12px}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main class="card">
+  <div class="eyebrow">To the girl who makes my world beautiful</div>
+  <h1>Deepika <span>❤️</span></h1>
+  <div class="year">HAPPY NEW YEAR · 2027</div>
+  <div class="rose">🌹 ✨ 🌹</div>
+
+  <p>Dear Deepika,</p>
+  <p>Some people make life beautiful just by being in it… and <span class="highlight">you are that special person for me.</span> Your smile feels like sunshine, your voice feels like my favourite song, and even a simple thought of you can make my day brighter. 💗</p>
+  <p>This New Year, I don't wish for a perfect life. I wish for little moments with you — silly conversations, endless smiles, sweet memories, and a thousand reasons to make you feel special.</p>
+  <p class="highlight">If I could make one wish at midnight, it would be to see you smile today, tomorrow, and in every beautiful year ahead. 🌙</p>
+
+  <div class="rose">♡ ───────── ♡</div>
+  <div class="question">So, Deepika… will you give my heart a chance and let me love you? 💍</div>
+  <p>Will you be my special someone — not just for this New Year, but for all the beautiful years waiting for us?</p>
+
+  <div class="buttons">
+    <button class="yes" onclick="answerYes()">Yes, let's make memories! ❤️</button>
+    <button class="time" onclick="answerTime()">I need a little time 💕</button>
+  </div>
+  <div id="reply" aria-live="polite"></div>
+  <div class="signature">WITH ALL MY HEART · JUST FOR YOU</div>
+  <div class="small">No pressure, only honest feelings. Your happiness matters most. 💗</div>
+</main>
+<script>
+const sky=document.getElementById('sky');
+function floatHeart(){
+ const e=document.createElement('span');e.className='float';e.textContent=['♥','♡','❤','✦'][Math.floor(Math.random()*4)];
+ e.style.left=Math.random()*100+'%';e.style.fontSize=(13+Math.random()*24)+'px';
+ e.style.animationDuration=(7+Math.random()*8)+'s';sky.appendChild(e);setTimeout(()=>e.remove(),16000);
+}
+for(let i=0;i<24;i++)setTimeout(floatHeart,i*350);
+setInterval(floatHeart,650);
+function answerYes(){
+ document.getElementById('reply').textContent='You just made my heart smile, Deepika! Here’s to a beautiful beginning and countless memories together. ❤️🥹✨';
+ for(let i=0;i<55;i++)setTimeout(floatHeart,i*45);
+}
+function answerTime(){
+ document.getElementById('reply').textContent='Take all the time you need, Deepika. I respect your feelings, and I’m glad I could share mine with you. 💗';
+}
+</script>
+</body>
+</html>
